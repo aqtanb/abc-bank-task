@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">abc</string>
+    <string name="app_search">Search</string>
+    <string name="app_cd_fab">Stats</string>
+    <string name="app_cd_carousel_image">Carousel Image</string>
+    <string name="app_cd_user_profile_picture">User Profile Picture</string>
+    <string name="app_cd_list_item_image">List Item Image</string>
+    <string name="stats_list_count">List (%d items)</string>
+    <string name="stats_top_chars_title">Top 3 characters:</string>
+    <string name="stats_title">Statistics</string>
 </resources>
